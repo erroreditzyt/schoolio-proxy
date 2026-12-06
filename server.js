@@ -4362,7 +4362,7 @@ app.all("/proxy", async (req, res) => {
 </html>`);
     }
 });
-
+require("./schoolio-image-ai.js")(app);
 app.use((req, res) => {
     res.status(404).json({
         error: "Schoolio route not found"
